@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Product </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<script src="script.js"></script>
+</head>
+<body>
+    <div class="header">
+    <div class="container">
+        <div class="navbar">
+            <div class="logo"></div>
+            <img src="Images/logo2.png" width="200px" alt="INSOMNIA">
+            <nav>
+                <ul id="Menu">
+                    <li><a href="INSOMNIA.html" style="color: black;">Beranda</a></li>
+                    <li><a href="product.html" style="color: black;">Produk</a></li>
+                    <li><a href="account.html" style="color: black;">Akun</a></li>
+                </ul>
+            </nav>  
+            <div class="search-container"> 
+        <input type="text" id="searchInput" placeholder="Cari Produk...">
+        <button onclick="searchFunction()" style="color: white;">Cari</button>
+    </div>    
+            <div class="cart">
+         <a href="cart.html"><img src="Images/cart.png" width="30px" height="30px" alt="Cart"></a>
+                <img src="Images/menu.png" class="menu-icon" onclick="menutoggle()">
+            </div>
+    </div>
+
+        <div class="small-container">
+
+            <div class="row row-2">
+                <h2> Semua Produk </h2>
+                <select>
+                    <option>Urutkan Berdasarkan</option>
+                    <option>Harga</option>
+                    <option>Popularitas</option>
+                    <option>Rating</option>
+                    <option>Penjualan</option>
+                </select>
+            </div>
+            <div class="row">
+                <div class="col-4">
+                    <img src="Images2/product-7.jpg">
+                    <h4>Kaos Kaki HR-X</h4>
+                    <div class="rating">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                       <i class="fa fa-star-o"></i>
+                    </div>
+                    <p>Rp15.000</p>
+                </div>    
+        </div>
+        <div class="page-btn">
+            <span>1</span>
+            <span>2</span>
+            <span>3</span>
+            <span>4</span>
+            <span>&#8594;</span>
+     </div>
+<div class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-col-1">
+                <h3>Download</h3>
+                
+                <div class="app-logo">
+                    <img src="Images2/play-store.png">
+                    <img src="Images2/app-store.png">
+                </div>
+            </div>
+            <div class="footer-col-2">
+                <img src="Images/logo2.png">
+               
+            </div>
+            <div class="footer-col-3">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="INSOMNIA.html">Beranda</a></li>
+                    <li><a href="product.html">Produk</a></li>
+                    <li><a href="account.html">Akun</a></li>
+                </ul>
+            </div>
+            <div class="footer-col-4">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li><a href="">Instagram</a></li>
+                    <li><a href="">Facebook</a></li>
+                    <li><a href="">Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">Copyright 2026 - INSOMNIA</p>
+    </div>
+    </div>
+    <script>
+        var MenuItems = document.getElementById("Menu");
+        MenuItems.style.maxHeight = "0px";
+
+        function menutoggle(){
+            if(MenuItems.style.maxHeight == "0px"){
+                MenuItems.style.maxHeight = "200px";
+            }
+            else{
+                MenuItems.style.maxHeight = "0px";
+            }
+        }
+
+        function searchProducts() {
+            var input = document.getElementById('searchInput');
+            var filter = input.value.toUpperCase();
+            var products = document.querySelectorAll('.col-4');
+
+            for (var i = 0; i < products.length; i++) {
+                var h4 = products[i].getElementsByTagName('h4')[0];
+                if (h4) {
+                    var txtValue = h4.textContent || h4.innerText;
+                    if (txtValue.toUpperCase().indexOf(filter) > -1) {
+                        products[i].style.display = "";
+                    } else {
+                        products[i].style.display = "none";
+                    }
+                }
+            }
+        }
+    </script>
+</body>                
+</html>

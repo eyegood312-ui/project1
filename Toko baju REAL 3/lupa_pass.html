@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lupa Password - INSOMNIA</title>
+    <link rel="stylesheet" href="style.css"> <!-- Menggunakan style.css yang sama -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="script.js" defer></script> <!-- Menggunakan script.js yang sama -->
+</head>
+<body>
+  
+
+    <div class="account-page">
+        <div class="container">
+            <div class="row">
+                <div class="col-2">
+                    <img src="Images2/image1.png" width="100%">
+                </div>
+                <div class="col-2">
+                    <div class="form-container">
+                        <h2>Lupa Password</h2>
+                        <p>Masukkan Email</p>
+                        <form id="Forgot">
+                            <input type="email" id="email" placeholder="Email Required">
+                            <button type="submit" class="btn" style="color: white;">Kirim Link Reset</button>
+                        </form>
+                        <div id="message" style="display: none; margin-top: 10px; color:green ;"></div>
+                        <a href="account.html" style="display: block; margin-top: 10px;">Kembali</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-col-1">
+                <h3>Download</h3>
+                <p></p>
+                <div class="app-logo">
+                    <img src="Images2/play-store.png">
+                    <img src="Images2/app-store.png">
+                </div>
+            </div>
+            <div class="footer-col-2">
+                <img src="Images/logo2.png">
+                <p></p>
+            </div>
+            <div class="footer-col-3">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="INSOMNIA.html">Beranda</a></li>
+                    <li><a href="product.html">Produk</a></li>
+                    <li><a href="account.html">Akun</a></li>
+                </ul>
+            <div class="footer-col-4">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li><a href="">Instagram</a></li>
+                    <li><a href="">Facebook</a></li>
+                    <li><a href="">Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">Copyright 2026 - INSOMNIA</p>
+    </div>
+    </div>
+    <script>
+        function searchFunction(){
+            const query = document.getElementById("searchInput").value.trim();
+            if (query === ""){
+                alert("Masukkan Kata Kunci");
+                return;
+            }
+
+            alert("Mencari: " + query);
+        }
+
+        var MenuItems = document.getElementById("Menu");
+        MenuItems.style.maxHeight = "0px";
+
+        function menutoggle(){
+            if(MenuItems.style.maxHeight == "0px"){
+                MenuItems.style.maxHeight = "200px";
+            }
+            else{
+                MenuItems.style.maxHeight = "0px";
+            }
+        }
+    </script>
+    
+    
+</body>
+</html>

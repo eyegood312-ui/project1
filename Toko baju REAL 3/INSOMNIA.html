@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INSOMNIA | Clothes Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<script src="script.js"></script>
+</head>
+<body>
+    <div class="header">
+    <div class="container">
+        <div class="navbar">
+            <div class="logo"></div>
+           <a href="INSOMNIA.html"><img src="Images/logo2.png" width="200px" alt="INSOMNIA"></a>
+            <nav>
+                <ul id="Menu">
+                    <li><a href="INSOMNIA.html" style="color: black;">Beranda</a></li>
+                    <li><a href="product.html" style="color: black;">Produk</a></li>
+                    <li><a href="account.html" style="color: black;">Akun</a></li>
+                </ul>
+            </nav>
+    <div class="search-container"> 
+        <input type="text" id="searchInput" placeholder="Cari Produk...">
+        <button onclick="searchFunction()" style="color: white;">Cari</button>
+    </div>         
+
+            <div class="cart">
+                <a href="cart.html"><img src="Images/cart.png" width="30px" height="30px" alt="Cart"></a>
+                <img src="Images/menu.png" class="menu-icon" onclick="menutoggle()">
+            </div>
+    </div>
+    </div>
+    
+    <div class="row">
+        <div class="col-2">
+            <h1>SELAMAT DATANG DI INSOMNIA</h1>
+            <p>Disini Tersedia Berbagai Produk Menarik</p>
+            <a href="product.html" class="btn" style="color: white;">Jelajahi</a>
+        </div>
+        <div class="col-2">
+            <img src="Images2/image1.png">
+
+    </div>
+    </div>
+
+
+    <div class="categories">
+        <div class="small-container">
+        <div class="row">
+            <div class="col-3">
+                <img src="Images2/product-1.jpg">
+                <h4>Kaos Puma Merah</h4>
+                <p style="text-align: center;"></p>
+            </div>
+            <div class="col-3">
+                <img src="Images2/product-2.jpg">
+                <h4>Sepatu HR-X</h4>
+                <p style="text-align: center;"></p>
+            </div>
+            <div class="col-3">
+                <img src="Images2/product-3.jpg">
+                <h4>Celana Olahraga Abu</h4>
+                <p style="text-align: center;"></p>
+            </div>
+        </div>
+        </div>
+
+        <div class="small-container">
+            <h2 class="title">Produk Unggulan</h2>
+            <div class="row">
+                <div class="col-4">
+                   <a href="product-detail.html"><img src="Images2/product-1.jpg"></a>
+                    <a href="product-detail.html"><h4>Kaos Puma Merah</h4></a>
+                    <div class="rating">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                       <i class="fa fa-star-o"></i>
+                    </div>
+                    <p>Rp80.000</p>
+                </div>
+            
+                <div class="col-4">
+                   <a href="product-detail.html"><img src="Images2/product-12.jpg"></a>
+                    <a href="product-detail.html"><h4>Celana Joger Hitam</h4></a>
+                    <div class="rating">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                       <i class="fa fa-star-o"></i>
+                    </div>
+                    <p>Rp90.000</p>
+                </div>
+            
+                <div class="col-4">
+                   <a href="product-detail.html"><img src="Images2/product-10.jpg"></a>
+                    <a href="product-detail.html"><h4>Sepatu HR-X Hitam</h4></a>
+                    <div class="rating">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                       <i class="fa fa-star-o"></i>
+                    </div>
+                    <p>Rp77.000</p>
+                </div>
+
+                <div class="col-4">
+                   <a href="product-detail.html"><img src="Images2/product-9.jpg"></a>
+                    <a href="product-detail.html"><h4>Jam Tangan ROASTER Black & Gold </h4></a>
+                    <div class="rating">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                       <i class="fa fa-star-o"></i>
+                    </div>
+                    <p>Rp566.000</p>
+                </div>
+
+        
+    
+                <h2 class="title">Produk</h2>
+                <div class="row">
+                    <div class="col-4">
+                        <img src="Images2/product-4.jpg">
+                        <h4>Kaos Polo Puma Biru</h4>
+                        <div class="rating">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                           <i class="fa fa-star-o"></i>
+                        </div>
+                        <p>Rp99.000</p>
+                    </div>
+                    <div class="col-4">
+                        <img src="Images2/product-5.jpg">
+                        <h4>Sepatu HR-X Putih</h4>
+                        <div class="rating">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                           <i class="fa fa-star-o"></i>
+                        </div>
+                        <p>Rp100.000</p>
+                    </div>
+                </div>
+                
+
+        <div class="offer">
+            <div class="small-container">
+                <div class="row">
+                   <div class="col-2">
+                    <img src="Images2/exclusive.png" class="offer-img">
+                     </div>
+                    <div class="col-2">
+                        <p>Silahkan Lihat Produk Terbaru Kami</p>
+                        <h1>Smartwatch Orange 4</h1>
+                        <small>Jika Tertarik, Klik Tombol Disamping </small>
+                        <a href="" style="color: rgb(251, 0, 0);">Jelajahi</a>
+                    </div>
+
+                    <div class="testimonial">
+                        <div class="small-container">
+                            <div class="row">
+                                <div class="col-3">
+                                    <i class="fa fa-quote-left"></i>
+                                    <p>Produk ditoko ini masih kurang lengkap</p>
+                                    <div class="rating">
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star-o"></i>
+                                    </div>
+                                    <img src="Images2/user-1.png">
+                                    <h3>Eliza</h3>
+                                </div>
+                                 <div class="col-3">
+                                    <i class="fa fa-quote-left"></i>
+                                    <p>Produknya menarik</p>
+                                    <div class="rating">
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star-o"></i>
+                                    </div>
+                                    <img src="Images2/user-2.png">
+                                    <h3>Ridho</h3>
+                                </div>
+                                 <div class="col-3">
+                                    <i class="fa fa-quote-left"></i>
+                                    <p>Harga terlalu mahal!!!</p>
+                                    <div class="rating">
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star-o"></i>
+                                    </div>
+                                    <img src="Images2/user-3.png">
+                                    <h3>Jill</h3>
+                                 </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    <div class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-col-1">
+                <h3>Download</h3>
+                <p></p>
+                <div class="app-logo">
+                    <img src="Images2/play-store.png">
+                    <img src="Images2/app-store.png">
+                </div>
+            </div>
+            <div class="footer-col-2">
+                <img src="Images/logo2.png">
+                <p></p>
+            </div>
+            <div class="footer-col-3">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="INSOMNIA.html" style="color: white;">Beranda</a></li>
+                    <li><a href="product.html" style="color: white;">Produk</a></li>
+                    <li><a href="account.html" style="color: white;">Akun</a></li>
+                </ul>
+            </div>
+            <div class="footer-col-4">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li><a href="" style="color: white;">Instagram</a></li>
+                    <li><a href="" style="color: white;">Facebook</a></li>
+                    <li><a href="" style="color: white;">Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">Copyright 2026 - INSOMNIA</p>
+    </div>
+    </div>
+    <script>
+        function searchFunction(){
+            const query = document.getElementById("searchInput").value.trim();
+            if (query === ""){
+                alert("Masukkan Kata Kunci");
+                return;
+            }
+
+            alert("Mencari: " + query);
+        }
+
+        var MenuItems = document.getElementById("Menu");
+        MenuItems.style.maxHeight = "0px";
+
+        function menutoggle(){
+            if(MenuItems.style.maxHeight == "0px"){
+                MenuItems.style.maxHeight = "200px";
+            }
+            else{
+                MenuItems.style.maxHeight = "0px";
+            }
+        }
+    </script>
+</body>                
+</html>
